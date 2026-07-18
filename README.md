@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Travis Klinshaw
 
-<!--
-**tklinshaw03/tklinshaw03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Finance Graduate | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a finance graduate with a passion for using data to solve business problems. I'm currently building a portfolio of analytics projects using SQL, Excel, and Power BI to prepare for a career in data analytics and business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎓 Education
+
+- B.S. in Finance
+- Incoming M.S. in Finance Student
+
+---
+
+## 🛠 Technical Skills
+
+- SQL
+- Microsoft Excel
+- Power BI
+- Data Cleaning
+- Data Visualization
+- Financial Analysis
+- Dashboard Development
+
+---
+
+## 📂 Current Portfolio Projects
+
+🚧 **Currently Building**
+
+- Retail Sales Performance Dashboard
+- Financial Performance Dashboard
+- Customer Churn Analysis
+- Investment Portfolio Analytics
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Power BI
+- DAX
+- Python (Coming Soon)
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn
